@@ -3,27 +3,31 @@
 에스쿠드(Escu:de)의 **『あかときっ♥ －もっと脱がせて恋の魔砲－』 (2013년 본편 개선판, Windows 일본어판 Ver 1.02)**용 비공식 무삭제 한국어 패치입니다.  
 *(2010년 원작 초판 『あかときっ！ －夢こそまされ恋の魔砲－』 Ver 1.05용 패치도 릴리즈 목록에서 함께 받으실 수 있습니다.)*
 
-- [2013년판 Ver 1.02 한국어 패치 v2.0.1 내려받기](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/download/v2.0.1/Akatoki_Motto_102_KO.zip)
-- [2010년판 Ver 1.05 한국어 패치와 글자 조절기](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/tag/v1.0.0)
+**v2.0.2에서 엔딩 크레딧이 시작될 때 게임이 종료되는 문제를 고쳤습니다.** 기존 저장 파일은 그대로 사용할 수 있습니다. [수정 내역](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/tag/v2.0.2)
 
-> **v2.0.0에서는 기록 초기화 중 게임이 종료될 수 있습니다.** 먼저 게임을 종료하고 v2.0.1의 ZIP을 덮어쓰세요. 기존 저장 파일과 호환됩니다. [수정 내역 보기](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/tag/v2.0.1)
+| 사용하는 버전 | 내려받을 파일 |
+| --- | --- |
+| 2013년판 한국어 패치 v2.0.0 또는 v2.0.1 | [v2.0.2 업데이트 (약 0.95 MB)](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/download/v2.0.2/Akatoki_Motto_KO_v2.0.0-v2.0.1_to_v2.0.2.zip) |
+| 2013년판 Ver 1.02에 처음 설치하거나 기존 패치 버전을 모르는 경우 | [v2.0.2 전체 패치 (약 151 MB)](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/download/v2.0.2/Akatoki_Motto_102_KO.zip) |
+| 2010년판 Ver 1.05 | [v1.0.0 한국어 패치와 글자 조절기](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/tag/v1.0.0) |
 
-> 설치에는 게임 본편과 공식 업데이트가 필요합니다. GitHub의 초록색 **Code** 버튼이나 Source code 압축 파일에는 패치 파일이 들어 있지 않으므로, 반드시 위 **릴리즈 페이지(Releases)**에서 최신 패치 압축 파일을 받아 적용하세요.
-
----
+위 표에서 해당하는 파일 하나만 받으세요. GitHub의 **Code** 버튼과 **Source code** 압축 파일에는 패치가 들어 있지 않습니다.
 
 ## 설치 방법 (2013년 본편 개선판 Ver 1.02)
 
-1. 게임이 실행 중이라면 종료하고, 기존 설치 폴더를 백업합니다.
-2. 『あかときっ♥ －もっと脱がせて恋の魔砲－』 일본어판에 공식 업데이트 **Ver 1.01 → Ver 1.02**를 순서대로 적용합니다.
-3. **[GitHub 릴리즈 페이지](https://github.com/sirecoymarsh/akatoki-korean-patch/releases)**에서 최신 개선판 한국어 패치 압축 파일을 내려받습니다.
-4. 압축을 풀어 나온 모든 파일과 폴더를 `akatoki.exe`가 있는 게임 폴더에 그대로 덮어씁니다.
-5. `akatoki.exe`를 바로 실행합니다.
+1. 게임을 종료합니다.
+2. 처음 설치하는 경우 일본어판 본편에 공식 업데이트 **Ver 1.01 → Ver 1.02**를 순서대로 적용합니다. 한국어 패치 v2.0.0 또는 v2.0.1을 사용 중이면 이 단계를 건너뜁니다.
+3. 위에서 받은 ZIP 안의 파일과 폴더를 모두 `akatoki.exe`가 있는 폴더에 덮어씁니다.
+4. `akatoki.exe`를 실행합니다.
    - 한국어 Windows 10/11 환경에서 별도 로케일 에뮬레이터나 구형 VC90 런타임(`VCOMP90.DLL`) 설치 없이 바로 실행됩니다.
    - `VCOMP140.DLL`이 없다는 메시지가 뜨면 [Microsoft Visual C++ 재배포 가능 패키지 x86](https://aka.ms/vc14/vc_redist.x86.exe)을 설치하세요.
    - Windows의 응용 프로그램 제어 정책에 따라 서명되지 않은 실행 파일이 차단될 수 있습니다. 이 경우 보안 설정은 유지하고 관리되는 PC에서는 관리자에게 문의하세요.
 
 ---
+
+## 엔딩에서 멈췄던 경우
+
+업데이트 후 엔딩 직전 저장을 불러와 진행하세요. 기록을 초기화할 필요가 없습니다. 에필로그와 보상이 끝나면 **클리어 데이터 저장** 질문에서 **예**를 누르고 빈 슬롯에 저장하세요. 다음 회차에 보상을 이어받으려면 타이틀에서 그 슬롯을 불러오세요.
 
 ## 주요 포함 내용
 
@@ -42,7 +46,7 @@
 
 ## 지원 버전 안내
 
-- **2013년 본편 개선판 (`あかときっ♥ －もっと脱がせて恋の魔砲－` Ver 1.02)**는 [v2.0.1 릴리스](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/tag/v2.0.1)를 사용하세요.
+- **2013년 본편 개선판 (`あかときっ♥ －もっと脱がせて恋の魔砲－` Ver 1.02)**는 [v2.0.2 릴리스](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/tag/v2.0.2)를 사용하세요.
 - **2010년 원작 초판 (`あかときっ！ －夢こそまされ恋の魔砲－` Ver 1.05)**: 이전 릴리즈 (`v1.0.0`)
 
 세이브 데이터는 기존 문서 폴더 아래 `ESCUDE\Akatoki\save` (2010년판은 `ESCUDE\AkatokiData\save`)에 그대로 유지됩니다.
