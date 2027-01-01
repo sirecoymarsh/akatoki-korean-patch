@@ -8,9 +8,16 @@
 | --- | --- |
 | 2013년판 한국어 패치 v2.0.0·v2.0.1·v2.0.2 | [v2.1.0 업데이트 (약 1.92 MB)](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/download/v2.1.0/Akatoki_Motto_KO_v2.0.0-v2.0.2_to_v2.1.0.zip) |
 | 2013년판 Ver 1.02에 처음 설치하거나 기존 패치 버전을 모르는 경우 | [v2.1.0 전체 패치 (약 152 MB)](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/download/v2.1.0/Akatoki_Motto_102_KO.zip) |
-| 2010년판 Ver 1.05 | [v1.0.0 한국어 패치와 글자 조절기](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/tag/v1.0.0) |
+| 2010년 원작 Ver 1.05, 한국어 패치 v1.0.0 사용 중 | [v1.0.1 엔딩 수정 업데이트 (약 282 KB)](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/download/v1.0.1/Akatoki_105_KO_v1.0.0_to_v1.0.1.zip) |
+| 2010년 원작 Ver 1.05에 처음 설치하거나 기존 패치 버전을 모르는 경우 | [v1.0.1 전체 패치 (약 156 MB)](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/download/v1.0.1/Akatoki_105_KO.zip) |
 
 위 표에서 해당하는 파일 하나만 받으세요. GitHub의 **Code** 버튼과 **Source code** 압축 파일에는 패치가 들어 있지 않습니다.
+
+## 2010년 원작 Ver 1.05 엔딩 수정
+
+[구판 v1.0.1](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/tag/v1.0.1)은 엔딩 크레딧이 시작될 때 화면이 검게 변하고 게임이 종료되던 문제를 고칩니다. 게임을 종료하고 위 표의 구판 ZIP 한 개를 `akatoki.exe`가 있는 폴더에 덮어쓰세요. 기존 엔딩 직전 세이브를 그대로 불러오면 됩니다. 기록을 초기화할 필요가 없습니다.
+
+[구판 글자 조절기](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/download/v1.0.1/AkatokiFont.exe)는 선택 사항입니다. 기존 도구를 그대로 사용할 수 있습니다. 처음 적용한 뒤 게임을 시작하거나 다시 실행하세요. 이후 변경은 다음 일반 대사부터 적용됩니다. 전체 화면 독백에는 적용되지 않습니다.
 
 ## 설치 방법 (2013년 본편 개선판 Ver 1.02)
 
@@ -53,6 +60,6 @@
 ## 지원 버전 안내
 
 - **2013년 본편 개선판 (`あかときっ♥ －もっと脱がせて恋の魔砲－` Ver 1.02)**는 [v2.1.0 릴리스](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/tag/v2.1.0)를 사용하세요.
-- **2010년 원작 초판 (`あかときっ！ －夢こそまされ恋の魔砲－` Ver 1.05)**은 [v1.0.0 릴리스](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/tag/v1.0.0)를 사용하세요.
+- **2010년 원작 초판 (`あかときっ！ －夢こそまされ恋の魔砲－` Ver 1.05)**은 [v1.0.1 릴리스](https://github.com/sirecoymarsh/akatoki-korean-patch/releases/tag/v1.0.1)를 사용하세요.
 
 세이브 데이터는 기존 문서 폴더 아래 `ESCUDE\Akatoki\save` (2010년판은 `ESCUDE\AkatokiData\save`)에 그대로 유지됩니다.
